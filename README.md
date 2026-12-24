@@ -1,43 +1,27 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-card-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-card-light.svg" />
-  <img alt="Khojiakbar — profile card" src="./assets/profile-card-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.png">
+  <img src="./assets/header-light.png" width="640" alt="AI writes the draft. I decide what ships.">
 </picture>
 
-### 🛠️ Stack
+I am a product engineer in Tashkent. I take products from the first idea to their first customers.
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,redux,nodejs,nestjs,postgres,prisma,redis,mongodb,docker,nginx,githubactions,vercel,linux,figma&perline=9" alt="Tech stack" />
-
-</div>
-
-### 🚀 Featured work
-
-| Project | What I did |
+| Product | What I did |
 |---|---|
-| **[D-Clinics](https://www.dclinics.uz)** | Lead frontend of a multi-module clinic ERP used by **50+ clinics** |
-| **[D-Clinics Mobile](https://play.google.com/store/apps/details?id=com.dclinics.mobile)** | Ported the full ERP to React Native (Expo) — live on Google Play |
-| **[CliniCall](https://clinicall.uz/en)** | System architecture + React analytics frontend (~100 calls/day) |
-| **[RopAI](https://ropai.uz)** | Founder — AI sales assistant built solo, live with first customers |
+| [RopAI](https://ropai.uz) | My own product: AI that scores every sales call in Uzbek and Russian. Designed, built and launched alone. |
+| [D-Clinics](https://www.dclinics.uz/en) | A system used by more than 50 clinics. I lead the web frontend and built the app: [Google Play](https://play.google.com/store/apps/details?id=com.dclinics.mobile), [App Store](https://apps.apple.com/us/app/d-clinics/id6788696510). |
+| [D-System](https://www.dsystem.uz/en) | An ERP for manufacturers. The web frontend with one colleague, the website alone. |
+| [D-System mobile](https://www.dsystem.uz/en/app) | The same ERP on a phone and a tablet, made alone. On its way to the App Store and Google Play. |
+| [CliniCall](https://clinicall.uz/en) | A call centre for clinics. System architecture and the analytics in React. |
 
-### 📈 Activity
+### Open source
 
-<div align="center">
+```bash
+npm i @hojiakbar_dev/data-table   # a table people can rearrange, and that remembers how they left it
+npm i @hojiakbar_dev/calendar     # a calendar that keeps its events on your server
+```
 
-<img src="https://streak-stats.demolab.com?user=khojiakbarr&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=22D3EE&currStreakLabel=6366F1" alt="GitHub streak" />
+[data-table](https://github.com/khojiakbarr/data-table): [playground](https://khojiakbarr.github.io/data-table/) · [calendar](https://github.com/khojiakbarr/calendar): [demo](https://khojiakbarr.github.io/calendar/) and [docs](https://khojiakbarr.github.io/calendar/docs.html)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/khojiakbarr/khojiakbarr/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/khojiakbarr/khojiakbarr/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/khojiakbarr/khojiakbarr/output/github-snake-dark.svg" />
-</picture>
+### Write to me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-khojiakbar.uz-6366F1?style=for-the-badge&logo=google-chrome&logoColor=white)](https://khojiakbar.uz)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khojiakbar-chinozbekov-14698532b/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/khojiakbar_developer)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khojiakbarr09@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:6366F1,100:22D3EE&animation=twinkling" width="100%"/>
-
-</div>
+[khojiakbar.uz](https://khojiakbar.uz) · [LinkedIn](https://www.linkedin.com/in/khojiakbar-chinozbekov-14698532b/) · [Telegram](https://t.me/khojiakbar_developer)
