@@ -24,4 +24,4 @@ npm i @hojiakbar_dev/calendar     # a calendar that keeps its events on your ser
 
 ### Write to me
 
-[khojiakbar.uz](https://khojiakbar.uz) · [LinkedIn](https://www.linkedin.com/in/khojiakbar-chinozbekov-14698532b/) · [Telegram](https://t.me/khojiakbar_developer)
+[khojiakbar.uz](https://khojiakbar.uz) · [LinkedIn](https://www.linkedin.com/in/khojiakbar-chinozbekov-14698532b/) · [Telegram](https://t.me/khojiakbar_developer) · [X](https://x.com/Hojiakbar_dev)
