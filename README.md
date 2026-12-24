@@ -8,7 +8,8 @@ I am a product engineer in Tashkent. I take products from the first idea to thei
 | Product | What I did |
 |---|---|
 | [RopAI](https://ropai.uz) | My own product: AI that scores every sales call in Uzbek and Russian. Designed, built and launched alone. |
-| [D-Clinics](https://www.dclinics.uz/en) | A system used by more than 50 clinics. I lead the web frontend and built the app: [Google Play](https://play.google.com/store/apps/details?id=com.dclinics.mobile), [App Store](https://apps.apple.com/us/app/d-clinics/id6788696510). |
+| [D-Clinics](https://www.dclinics.uz/en) | A system used by more than 50 clinics. I lead the web frontend. |
+| [D-Clinics mobile](https://play.google.com/store/apps/details?id=com.dclinics.mobile) | The whole clinic on a phone, made alone. On [Google Play](https://play.google.com/store/apps/details?id=com.dclinics.mobile) and the [App Store](https://apps.apple.com/us/app/d-clinics/id6788696510). |
 | [D-System](https://www.dsystem.uz/en) | An ERP for manufacturers. The web frontend with one colleague, the website alone. |
 | [D-System mobile](https://www.dsystem.uz/en/app) | The same ERP on a phone and a tablet, made alone. On its way to the App Store and Google Play. |
 | [CliniCall](https://clinicall.uz/en) | A call centre for clinics. System architecture and the analytics in React. |
